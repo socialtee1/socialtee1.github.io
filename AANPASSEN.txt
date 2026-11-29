@@ -1,0 +1,35 @@
+SOCIALTEE.BE — ZO ZIT DE SITE IN ELKAAR
+========================================
+
+ONLINE ZETTEN
+Upload de volledige inhoud van deze map naar de hoofdmap van je hosting
+(de map waar socialtee.be naar wijst, vaak "public_html" of "www").
+De bestanden robots.txt, sitemap.xml, og-image.jpg en 404.html horen daar ook.
+Daarna: dien https://socialtee.be/sitemap.xml in bij Google Search Console.
+
+ADRESSEN
+  socialtee.be/                      home (Nederlands)
+  socialtee.be/work/                 overzicht cases
+  socialtee.be/work/sallt/           elke case heeft een eigen pagina
+  socialtee.be/apparel/  en  /contact/
+  socialtee.be/en/...                dezelfde pagina's in het Engels
+
+EEN FOTO VERVANGEN (dat kan je zelf)
+Alle foto's staan in  assets/img/<case>/  met een beschrijvende naam die
+eindigt op een nummer, bv. sallt-racing-team-beachrace-gravel-01.webp
+Vervang een foto door een nieuwe met EXACT dezelfde naam (formaat .webp).
+Tip: exporteer staand op max. 1400 px breed. Gratis omzetten naar .webp kan
+met bijvoorbeeld squoosh.app. Omdat elke pagina naar dezelfde bestanden
+verwijst, is de foto meteen overal vervangen.
+
+Mappen:
+  sallt, maxim-van-gils, sporthouse-pro-league, serge-pauwels, cyclelink,
+  gymnastics-show, wedding, merlo-campers, gravel-beach, road
+  site   = homepagina (hero, apparel, ...)
+  flick  = de korte fotoreeks bij het laden
+Video's staan in  assets/video/<case>/.
+
+TEKST, NIEUWE FOTO'S OF CASES TOEVOEGEN
+Elke pagina is een kopie van dezelfde site (dat is nodig voor Google),
+dus tekst aanpassen in één bestand is niet genoeg. Vraag het aan Claude:
+de bron wordt aangepast en alle pagina's worden in één keer opnieuw gebouwd.
